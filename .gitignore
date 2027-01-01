@@ -1,0 +1,9 @@
+# The competition rules do not allow sharing the data
+Dataset/*.csv
+
+# Created by the scripts
+outputs/
+submissions/
+catboost_info/
+__pycache__/
+*.pyc
